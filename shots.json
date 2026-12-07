@@ -1,5 +1,22 @@
 [
-  { "name": "1-start.jpg", "query": "?shot=start&seed=1" },
-  { "name": "2-play.jpg", "query": "?shot=play&seed=1" },
-  { "name": "3-end.jpg", "query": "?shot=end&seed=1" }
+  {
+    "name": "1-hero-attack.png",
+    "query": "?stage=1",
+    "description": "Harbor Dockers • a three-pass chain splits the back line and a rising shot beats the keeper."
+  },
+  {
+    "name": "2-press-trap.png",
+    "query": "?stage=2",
+    "description": "Redline Athletic • two overlapping press wedges crack the carrier’s Composure."
+  },
+  {
+    "name": "3-tempo-choice.png",
+    "query": "?stage=3",
+    "description": "Velvet Albion • a midfield turnover arms Overdrive Wave or Second Wind."
+  },
+  {
+    "name": "4-halftime-chalkboard.png",
+    "query": "?stage=4",
+    "description": "Velvet Albion • half-time formation, Team Talk and the live Floodlight Cup table."
+  }
 ]
